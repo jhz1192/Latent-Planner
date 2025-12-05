@@ -11,13 +11,10 @@ We are actively preparing to release our code and will make it publicly availabl
 ## Citation <a name="citation"></a>
 
 ```bibtex
-@misc{zhang2025lapfastlatentdiffusion,
-      title={LAP: Fast LAtent Diffusion Planner with Fine-Grained Feature Distillation for Autonomous Driving}, 
-      author={Jinhao Zhang and Wenlong Xia and Zhexuan Zhou and Youmin Gong and Jie Mei},
-      year={2025},
-      eprint={2512.00470},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2512.00470}, 
+@article{zhang2025lap,
+  title={LAP: Fast LAtent Diffusion Planner with Fine-Grained Feature Distillation for Autonomous Driving},
+  author={Zhang, Jinhao and Xia, Wenlong and Zhou, Zhexuan and Gong, Youmin and Mei, Jie},
+  journal={arXiv preprint arXiv:2512.00470},
+  year={2025}
 }
 ```
